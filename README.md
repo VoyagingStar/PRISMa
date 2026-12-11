@@ -48,11 +48,11 @@ The required environment can be easily set up using Conda. Please follow the ste
 
 ```bash
 # 1. Clone the repository
-git clone [https://github.com/yourusername/GNN-Mamba.git](https://github.com/yourusername/GNN-Mamba.git)
-cd GNN-Mamba
+git clone [https://github.com/yourusername/PRISMa.git](https://github.com/yourusername/PRISMa.git)
+cd PRISMa
 
 # 2. Create the conda environment from the provided configuration file
 conda env create -f environment.yml
 
 # 3. Activate the environment
-conda activate GNN-Mamba
+conda activate PRISMa
