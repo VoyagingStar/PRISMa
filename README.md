@@ -25,7 +25,7 @@ GNN-Mamba is the core MS/MS spectrum prediction module of PRISMa. It integrates 
 By combining local graph representations, global structural features, and experimental metadata, GNN-Mamba generates structure-informed MS/MS spectra with competitive prediction accuracy and computational efficiency, providing complementary spectral evidence for metabolite annotation.
 
 <p align="center">
-  <img src="images/GNN_Mamba.png" width="95%" alt="GNN-Mamba Architecture">
+  <img src="images/GNN-Mamba.png" width="95%" alt="GNN-Mamba Architecture">
 </p>
 
 
